@@ -1,0 +1,21 @@
+header {
+  background-color: #333980;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.router-outlet {
+  padding: 25px;
+  min-height: 100px;
+}
+
+footer {
+  background-color: #008044;
+  color: white;
+  padding: 15px;
+}
